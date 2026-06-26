@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  nornir-webui:
+    build: .
+    container_name: nornir_app
+    ports:
+      - "8501:8501" # Puerto por defecto de Streamlit
+    volumes:
+      - .:/app      # Monta el directorio actual local en /app del contenedor
+    networks:
+      - nornir-net
+
+networks:
+  nornir-net:
+    driver: bridge
+

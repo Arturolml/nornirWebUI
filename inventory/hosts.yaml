@@ -1,0 +1,5 @@
+sryt_forti:
+  groups:
+  - sryt_forti
+  hostname: 10.1.7.35
+  platform: fortinet

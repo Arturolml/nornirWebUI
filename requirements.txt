@@ -1,0 +1,6 @@
+nornir
+nornir-netmiko
+nornir-utils
+streamlit
+pandas
+tacacs_plus

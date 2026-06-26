@@ -1,0 +1,15 @@
+# Logs
+nornir.log
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+
+# (Opcional) Descomenta las siguientes líneas si no quieres subir tu inventario real a Git por seguridad
+# inventory/hosts.yaml
+# inventory/groups.yaml
